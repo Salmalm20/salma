@@ -9,3 +9,5 @@ def minimum(nombres):
 
 def ecart(nombres):
     return maximum(nombres) - minimum(nombres)
+def somme(nombres):
+    return sum(nombres)
